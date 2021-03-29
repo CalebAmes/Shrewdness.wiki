@@ -1,5 +1,5 @@
-# Did you know that a group of Apes is called a Shrewdness?
-## Welcome to the Shrewdness Ape Feature List
+# Welcome to the Shrewdness Ape Feature ListDid you know that a group of Apes is called a Shrewdness?
+## Did you know that a group of Apes is called a Shrewdness?
 
 ### User login and sign-up
   * visitors should be able to sign up with a username, email, and password
