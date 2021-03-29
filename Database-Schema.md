@@ -72,3 +72,5 @@ ref: notifications.user_id > users.id
 ref: notifications.channel_messages_id - channels.id
 ref: notifications.dms_id - dms.id
 ```
+
+Link: https://dbdiagram.io/d/60623891ecb54e10c33dd409
