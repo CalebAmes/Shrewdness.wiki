@@ -1,4 +1,4 @@
-# Welcome to the Shrewdness Ape Feature ListDid you know that a group of Apes is called a Shrewdness?
+# Welcome to the Shrewdness Ape Feature List
 ## Did you know that a group of Apes is called a Shrewdness?
 
 ### Web application to be native MacOS and Windows application
